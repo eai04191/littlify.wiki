@@ -16,4 +16,4 @@
 
 ## ネクストプレビュー
 
-![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/next_preview.png)
+![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/nextpreview.png)
