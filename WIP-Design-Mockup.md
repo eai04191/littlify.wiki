@@ -1,13 +1,19 @@
 製作途中のデザイン案をまとめておくページ
 
+これらのデザインは確定事項ではなく、あくまでもアイデアです。より良いアイデアがある方はお知らせください。
+
 ## ボリューム
 
-![](https://raw.githubusercontent.com/eai04191/littlify/doc/wiki/design_mockup/volume.png)
+![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/volume.png)
 
 ## コンテキストメニュー
 
-![](https://raw.githubusercontent.com/eai04191/littlify/doc/wiki/design_mockup/contextmenu.png)
+![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/contextmenu.png)
 
 ## 曲詳細画面
 
-![](https://raw.githubusercontent.com/eai04191/littlify/doc/wiki/design_mockup/open_with_littlify.png)
+![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/open_with_littlify.png)
+
+## ネクストプレビュー
+
+![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/next_preview.png)
