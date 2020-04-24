@@ -17,3 +17,7 @@
 ## ネクストプレビュー
 
 ![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/nextpreview.png)
+
+## 縦長レイアウト
+
+![](https://raw.githubusercontent.com/wiki/eai04191/littlify/images/design_mockup/vertical_layout.png)
